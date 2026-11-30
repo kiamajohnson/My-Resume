@@ -22,7 +22,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--yellow); outlin
 
 /* Hero */
 .hero { background: var(--sky); color: var(--ink); padding: 1.25rem 1.5rem 4.5rem; }
-.nav { max-width: 1000px; margin: 0 auto 3.5rem; display: flex; gap: 1.25rem; flex-wrap: wrap; font-weight: 700; }
+.nav { max-width: 3000px; margin: 0 auto 3.5rem; display: flex; gap: 1.25rem; flex-wrap: wrap; font-weight: 700; }
 .nav a { color: var(--ink); text-decoration: none; }
 .nav a:hover { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
